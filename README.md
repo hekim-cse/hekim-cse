@@ -15,9 +15,25 @@ AI 모델을 학습하고 API와 앱으로 연결합니다. 결과를 사용자�
 
 ## Tech Stack
 
-**AI & Data**　Python, PyTorch, CatBoost, LightGBM, LangGraph, RAG, OR-Tools  
-**Backend**　FastAPI, Flask, PostgreSQL, Pydantic  
-**App & Tools**　Flutter, Dart, Firebase, Git, GitHub Actions, Docker, Modal
+**Languages**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge) ![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
+
+**AI & Machine Learning**
+
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white) ![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langgraph&logoColor=white) ![CatBoost](https://img.shields.io/badge/CatBoost-F5C518?style=for-the-badge) ![LightGBM](https://img.shields.io/badge/LightGBM-64A853?style=for-the-badge) ![OR-Tools](https://img.shields.io/badge/OR--Tools-4285F4?style=for-the-badge&logo=google&logoColor=white) ![RAG](https://img.shields.io/badge/RAG-3978E8?style=for-the-badge)
+
+**Backend & Database**
+
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white) ![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white) ![Pydantic](https://img.shields.io/badge/Pydantic-E92063?style=for-the-badge&logo=pydantic&logoColor=white)
+
+**Application**
+
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white) ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
+
+**DevOps & Collaboration**
+
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white) ![Modal](https://img.shields.io/badge/Modal-37B878?style=for-the-badge)
 
 ## Experience & Awards
 
