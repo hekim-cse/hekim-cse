@@ -21,7 +21,7 @@ AI 모델을 학습하고 API와 앱으로 연결합니다. 결과를 사용자�
 
 **AI & Machine Learning**
 
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white) ![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langgraph&logoColor=white) ![CatBoost](https://img.shields.io/badge/CatBoost-F5C518?style=for-the-badge) ![LightGBM](https://img.shields.io/badge/LightGBM-64A853?style=for-the-badge) ![OR-Tools](https://img.shields.io/badge/OR--Tools-4285F4?style=for-the-badge&logo=google&logoColor=white) ![RAG](https://img.shields.io/badge/RAG-3978E8?style=for-the-badge)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white) ![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black) ![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langgraph&logoColor=white) ![CatBoost](https://img.shields.io/badge/CatBoost-F5C518?style=for-the-badge) ![LightGBM](https://img.shields.io/badge/LightGBM-64A853?style=for-the-badge) ![OR-Tools](https://img.shields.io/badge/OR--Tools-4285F4?style=for-the-badge&logo=google&logoColor=white) ![RAG](https://img.shields.io/badge/RAG-3978E8?style=for-the-badge)
 
 **Backend & Database**
 
@@ -40,3 +40,4 @@ AI 모델을 학습하고 API와 앱으로 연결합니다. 결과를 사용자�
 - **2024** — 학부연구생, 대한전기학회 하계학술대회 제1저자 논문 공동 발표, 생성형 AI 해커톤 대상
 - **2025** — 전산팀 인턴, AI 통화 연습 서비스 교내 학술제 대상
 - **2026.03.17 ~ 2026.10.07** — kt cloud TECH UP 2기 생성형 AI 과정 수료 (1,056시간)
+
