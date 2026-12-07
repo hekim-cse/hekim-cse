@@ -1,23 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="184" viewBox="0 0 900 184" role="img" aria-labelledby="title desc">
-<title id="title">HyungEun Kim — AI &amp; Software Engineering</title>
-<desc id="desc">Model, Service, Verify: a continuous engineering process.</desc>
-<rect width="900" height="184" rx="15" fill="#10233E"/>
-<path d="M0 20 Q0 0 20 0 H880 Q900 0 900 20" fill="none" stroke="#43D3C5" stroke-width="4"/>
-<g font-family="Arial, Helvetica, sans-serif">
-<text x="36" y="42" font-size="13" letter-spacing="3" font-weight="700" fill="#79DCD6">ENGINEERING NOTES</text>
-<text x="34" y="86" font-size="40" font-weight="700" fill="#F3F7FC">HyungEun Kim</text>
-<text x="36" y="116" font-size="19" fill="#B8D0E8">AI &amp; Software Engineering</text>
-<text x="36" y="151" font-size="14" fill="#9FB5CC">From model experiments to verified services.</text>
-</g>
-<path d="M500 91 H841" stroke="#3B5778" stroke-width="2" stroke-dasharray="5 6"/>
-<g font-family="Arial, Helvetica, sans-serif" text-anchor="middle" font-weight="700">
-<rect x="482" y="64" width="114" height="54" rx="10" fill="#193959" stroke="#73B9FA" stroke-width="1.5"/>
-<rect x="617" y="64" width="114" height="54" rx="10" fill="#193959" stroke="#73B9FA" stroke-width="1.5"/>
-<rect x="752" y="64" width="114" height="54" rx="10" fill="#174B51" stroke="#43D3C5" stroke-width="1.5"/>
-<text x="539" y="86" font-size="10" fill="#A6BCD2">01</text><text x="539" y="106" font-size="15" fill="#F3F7FC">MODEL</text>
-<text x="674" y="86" font-size="10" fill="#A6BCD2">02</text><text x="674" y="106" font-size="15" fill="#F3F7FC">SERVICE</text>
-<text x="809" y="86" font-size="10" fill="#79DCD6">03</text><text x="809" y="106" font-size="15" fill="#F3F7FC">VERIFY</text>
-</g>
-<path d="M809 128 V143 H539 V128" fill="none" stroke="#43D3C5" stroke-width="1.5" stroke-linecap="round"/>
-<path d="M534 134 L539 127 L544 134" fill="none" stroke="#43D3C5" stroke-width="1.5"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="156" viewBox="0 0 900 156" role="img" aria-labelledby="title">
+  <title id="title">HyungEun Kim — AI &amp; Software Engineering</title>
+  <rect x="1" y="1" width="898" height="154" rx="13" fill="#10243A" stroke="#344B61" stroke-width="2"/>
+  <rect x="34" y="31" width="4" height="94" rx="2" fill="#64D6BF"/>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="56" y="76" font-size="43" font-weight="700" letter-spacing="-1" fill="#F6F9FC">HyungEun Kim</text>
+    <text x="58" y="110" font-size="20" font-weight="400" fill="#B8C9D8">AI &amp; Software Engineering</text>
+  </g>
+  <g fill="none" stroke="#64D6BF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M730 78 L706 99 L730 120" transform="translate(0 -21)"/>
+    <path d="M805 57 L829 78 L805 99"/>
+    <path d="M751 105 L784 51"/>
+  </g>
 </svg>
