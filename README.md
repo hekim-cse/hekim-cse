@@ -1,6 +1,6 @@
-<p align="center">
-  <img src="assets/engineering-header.svg" alt="HyungEun Kim | AI &amp; Software Engineering" width="100%" />
-</p>
+# HyungEun Kim
+
+**AI & Software Engineer**
 
 AI 모델을 학습하고 API와 앱으로 연결합니다. 결과를 사용자에게 제공할 수 있는 조건을 확인하고 검증 기록을 남깁니다.
 
