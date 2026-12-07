@@ -1,8 +1,6 @@
 <div align="center">
 
-# HyungEun Kim
-
-**AI & Software Engineering**
+<img src="assets/engineering-header.svg" alt="HyungEun Kim | AI &amp; Software Engineering | Model, Service, Verify" width="100%" />
 
 모델을 학습하고, 서비스로 연결하며, 결과를 검증합니다.
 
