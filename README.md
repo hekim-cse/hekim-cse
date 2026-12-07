@@ -6,12 +6,12 @@ AI 모델을 학습하고 API와 앱으로 연결합니다. 결과를 사용자�
 
 ## Projects
 
-- **[AI 통화 연습 서비스](https://github.com/hekim-cse/maeumcall-ai-server)** — 1인 개발. 상세 업무 16개에 서버 검증 적용 및 회귀 테스트.
-- **[재구매 예측 및 저장](https://github.com/hekim-cse/pet-commerce-ai)** — 22인 팀 AI 파트. 모의 예측 50,517건 적재, 동일 실행 재시도 추가 0건.
-- **[학생 건강 위험도 분류](https://github.com/hekim-cse/student-health-risk-prediction)** — Kaggle 개인 실험. CatBoost 5-fold OOF Balanced Accuracy +6.83%p, 별도 PyTorch 모델 비교.
-- **[여행 일정 최적화](https://github.com/hekim-cse/chiwawa)** — 5인 팀 PM 및 AI 개발. 일정 계산 API, 공통 DTO, Modal 배포 구성.
-- **[로봇 배송 경로 최적화](https://github.com/hekim-cse/robot-delivery-route-optimization)** — 시뮬레이션 경로 탐색 및 앙상블, 고정 Holdout 평가.
-- **[개인화 식단 추천](https://github.com/hekim-cse/todays_ggini)** — 5인 팀 팀장. OR-Tools 및 FastAPI 연동, 15개 사례 식단 생성(품질 통과 7건, 경고 8건).
+- **[재구매 예측 및 저장](https://github.com/hekim-cse/pet-commerce-ai)** — 22인 팀 AI 파트. 생존모형 학습 및 확률 평가, 개발 EKS 모의 결과 50,517건 적재 및 동일 실행 재시도 추가 0건.
+- **[학생 건강 위험도 예측](https://github.com/hekim-cse/student-health-risk-prediction)** — Kaggle 팀 프로젝트 내 개인 모델링 실험. CatBoost OOF Balanced Accuracy 6.83%p 개선, E085 OOF 0.950687 및 앙상블 후보 검증.
+- **[로봇 배송 경로 탐색 및 모방학습](https://github.com/hekim-cse/robot-delivery-route-optimization)** — Kaggle 개인 프로젝트. 미관측 격자 시뮬레이션 4,800개 에피소드에서 배송 성공률 100%, 최단 경로 달성률 94.48%.
+- **[AI 통화 연습 서비스](https://github.com/hekim-cse/maeumcall-ai-server)** — 1인 개발, 고도화 진행 중. LangGraph 상세 업무 16개에 서버 검증 적용 및 회귀 테스트.
+- **[여행 일정 추천](https://github.com/hekim-cse/chiwawa)** — 5인 팀 PM 및 AI 개발. 날짜별 장소 배정, Held–Karp 방문 순서 최적화, API 규격 및 Modal 배포.
+- **[맞춤형 식단 추천](https://github.com/hekim-cse/todays_ggini)** — 5인 팀 팀장 및 모델링 담당. OR-Tools 기반 월간 식단 최적화, FastAPI 연동 및 [품질 검증](https://github.com/hekim-cse/todays_ggini/blob/main/modeling/experiments/docs/modeling_validation_optimizer_report.md).
 
 ## Tech Stack
 
