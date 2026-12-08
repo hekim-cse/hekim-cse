@@ -4,6 +4,8 @@
 
 AI 모델을 학습하고 API와 앱으로 연결합니다. 결과를 사용자에게 제공할 수 있는 조건을 확인하고 검증 기록을 남깁니다.
 
+[Notion 포트폴리오](https://nostalgic-dirigible-c82.notion.site/AI-42f86270a25481668141c9d3e07c845a)
+
 ## Projects
 
 - **[재구매 예측 및 저장](https://github.com/hekim-cse/pet-commerce-ai)** — 22인 팀 AI 파트. 생존모형 학습 및 확률 평가, 개발 EKS 모의 결과 50,517건 적재 및 동일 실행 재시도 추가 0건.
